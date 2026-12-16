@@ -2,4 +2,4 @@ images:
   - name: "bazzite"
     image: "ghcr.io/ublue-os/bazzite"
     tag: "stable"
-    digest: "sha256:c26449834016a830bd5531fdb96b100d709752b180012d941569bf778593a27f"
+    digest: "sha256:830982fad9fdb9ffa3d3000102f9e129f8a1aa25f775c29c837fd63de7097392"
